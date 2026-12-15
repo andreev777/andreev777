@@ -41,5 +41,5 @@ My focus: turning complex engineering workflows into fast, reliable, and maintai
 
 ## 📌 Featured Projects
 
-### [Project Name](https://github.com/andreev777/Crystal.UI)
+### [Crystal UI](https://github.com/andreev777/Crystal.UI)
 Open source UI library for desktop applications (WPF, XAML, C#)
