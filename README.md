@@ -19,15 +19,13 @@ My focus: turning complex engineering workflows into fast, reliable, and maintai
 ## 🛠 Tech Stack
 
 **Backend & Desktop**
-
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Autodesk Revit](https://img.shields.io/badge/Autodesk%20Revit-186BFF?style=for-the-badge&logo=autodesk&logoColor=white)
+- .NET
+- C#
+- Autodesk Revit API
 
 **Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+- React
+- TypeScript
 
 ---
 
